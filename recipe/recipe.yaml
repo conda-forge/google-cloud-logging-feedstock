@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-logging
-  version: "3.17.1"
+  version: "3.17.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 24af44573642b4c3f0154d34511ddac89589824ee802ee743464022845322327
+  sha256: 523b940b52d5f2b884b5a18998168eadc0a02c0855a9be580f60d824d1ca1735
 
 build:
   number: 0
